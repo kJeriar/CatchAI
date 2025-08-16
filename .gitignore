@@ -1,0 +1,28 @@
+# Ignorar entorno
+.env
+*.venv
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuración local
+*.log
+*.sqlite3
+*.db
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+docker-compose.override.yml
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,13 @@
+services:
+  catchai:
+    build: .
+    container_name: catchai
+    ports:
+      - "8501:8501"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - OPENAI_CHAT_MODEL=${OPENAI_CHAT_MODEL:-gpt-4o-mini}
+      - OPENAI_EMBED_MODEL=${OPENAI_EMBED_MODEL:-text-embedding-3-small}
+    volumes:
+      - ./vectorstore:/app/vectorstore
+      - ./data:/app/data

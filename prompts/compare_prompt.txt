@@ -1,0 +1,7 @@
+Compara críticamente los documentos A y B. Entrega:
+- Similitudes clave
+- Diferencias clave
+- Supuestos de cada documento
+- Conflictos o inconsistencias
+- Conclusión y recomendaciones
+Incluye citas breves (p.ej., nombre.pdf p. X) si están disponibles en el contexto.
